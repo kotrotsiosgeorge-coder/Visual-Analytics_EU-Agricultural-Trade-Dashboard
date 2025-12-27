@@ -44,4 +44,4 @@ A detailed report including methodology, data preparation, dashboard design, and
 Course Visual Analytics — Project Work
 Georgios Kotrotsios 
 August Kaufmann
-Jose Ferrari Carreto
+Jose Ferrari Careto
